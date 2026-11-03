@@ -2,14 +2,22 @@
   "latex-workshop.latex.path": "/Library/TeX/texbin",
   "latex-workshop.latex.tools": [
     {
+      "name": "latex-build-script",
+      "command": "/Users/avilamrs/.macOS/scripts/latex_build.sh",
+      "args": [
+        "%DOC_EXT%"
+      ]
+    },
+    {
       "name": "xelatex",
       "command": "xelatex",
       "args": [
         "-interaction=nonstopmode",
         "-halt-on-error",
         "-synctex=1",
-        "%DOC%"
-      ]
+        "%DOCFILE_EXT%"
+      ],
+      "cwd": "%DIR%"
     },
     {
       "name": "biber",
@@ -25,11 +33,18 @@
         "-xelatex",
         "-interaction=nonstopmode",
         "-halt-on-error",
-        "%DOC%"
-      ]
+        "%DOCFILE_EXT%"
+      ],
+      "cwd": "%DIR%"
     }
   ],
   "latex-workshop.latex.recipes": [
+    {
+      "name": "latex build script",
+      "tools": [
+        "latex-build-script"
+      ]
+    },
     {
       "name": "XeLaTeX + Biber",
       "tools": [
@@ -46,7 +61,7 @@
       ]
     }
   ],
-  "latex-workshop.latex.recipe.default": "latexmk (xelatex)",
+  "latex-workshop.latex.recipe.default": "latex build script",
   "latex-workshop.latex.autoBuild.run": "onSave",
   "terminal.integrated.env.osx": {
     "PATH": "/Library/TeX/texbin:${env:PATH}"

@@ -1,0 +1,288 @@
+\documentclass[10pt]{article}
+\usepackage[letterpaper,margin=0.78in]{geometry}
+\usepackage{fontspec}
+\setmainfont{texgyreschola}[
+  Extension=.otf,
+  UprightFont=*-regular,
+  BoldFont=*-bold,
+  ItalicFont=*-italic,
+  BoldItalicFont=*-bolditalic
+]
+\usepackage{microtype}
+\setlength{\emergencystretch}{3em}
+\hfuzz=16pt
+\usepackage{ragged2e}
+\usepackage{array,longtable,tabularx}
+\usepackage{multirow}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\definecolor{cvlinkblue}{HTML}{00AEEF}
+\usepackage[colorlinks=true,urlcolor=cvlinkblue,linkcolor=cvlinkblue,citecolor=cvlinkblue]{hyperref}
+\urlstyle{same}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\setlength{\LTpre}{0pt}
+\setlength{\LTpost}{0pt}
+\renewcommand{\arraystretch}{1.05}
+% Temporary column guides: change to \cvshowcolumnsfalse to hide them.
+\newif\ifcvshowcolumns
+\cvshowcolumnsfalse
+\newcommand{\cvcolumnguide}{%
+  \ifcvshowcolumns{\color{red!65}\vrule width 0.3pt\kern-0.3pt}\fi}
+\newcolumntype{L}{>{\raggedright\arraybackslash\bfseries}p{0.13\textwidth}}
+\newcolumntype{R}{>{\raggedright\arraybackslash}p{\dimexpr0.71\textwidth-2\tabcolsep\relax}}
+\newcolumntype{D}{>{\raggedleft\arraybackslash\itshape}p{0.12\textwidth}}
+% Rows without a separate date use the full content width.
+\newcommand{\cvwide}[1]{\multicolumn{2}{>{\justifying\arraybackslash}p{0.77\textwidth}@{}}{#1}}
+% Institution or venue, followed by the location when provided.
+% Place this row immediately after the entry title and before its description.
+\newcommand{\cvlocation}[1]{\cvwide{\noindent\textit{#1}}}
+\newcommand{\cvblank}{\rule{0pt}{0.65em}}
+% Indented award comments; continuation lines align with the comment text.
+\newcommand{\awardcomment}[1]{%
+  \cvwide{\noindent\hspace*{1em}\parbox[t]{\dimexpr\linewidth-1em\relax}{%
+    \justifying\hangindent=1em\hangafter=1\noindent
+    \makebox[1em][l]{--}#1}}}
+
+\begin{document}
+\thispagestyle{empty}
+\begin{center}
+{\LARGE\bfseries Nara Ávila}\\[1.1em]
+{\large Master's Student}\\
+Department of Mathematical Physics\\
+Physics Institute, University of São Paulo (USP)\\
+\emph{E-mail:} \href{mailto:nara.moraes@usp.br}{nara.moraes@usp.br}\\
+\emph{Website:} \url{https://fma.if.usp.br/~avilamrs}
+\end{center}
+\vspace{1.0em}
+\hrule
+\vspace{1.2em}
+\small
+\begin{longtable}{@{}L!{\cvcolumnguide}R!{\cvcolumnguide}D@{}}
+
+Education 
+ & \textbf{M.Sc.} in Nuclear Physics \href{https://fma.if.usp.br/~avilamrs}{[link]} & 2025 -- Present \\*
+ & \cvlocation{Physics Institute (IF), University of São Paulo (USP)} \\
+ & \cvwide{The research project focuses on the properties of quark--gluon plasma
+(QGP) created in relativistic heavy-ion collisions at the Large Hadron Collider
+(LHC) and the Relativistic Heavy Ion Collider (RHIC). Working within a research
+group specializing in heavy-ion physics and relativistic hydrodynamics, I use
+Bayesian model-to-data inference to constrain parameters describing the QGP. In
+particular, I investigate how correlations in experimental uncertainties affect
+parameter estimation and conclusions about the medium's properties, while
+exploring quantum computing methods to infer these correlations. My project
+combines computational modeling,
+machine-learning methods---including Gaussian-process emulation---and Markov
+chain Monte Carlo sampling to connect theoretical predictions with experimental
+measurements from heavy-ion collisions.} \\
+ & \cvwide{\cvblank} \\[-0.35em]
+& \textbf{B.Sc.} in Computer Engineering
+  \href{https://naavilam.github.io/diploma/Computer-Engineer-Bachelor.pdf}{[link]}
+  & 2006 -- 2011 \\*
+& \cvlocation{São Carlos School of Engineering (EESC), University of São Paulo (USP)} \\*
+
+& \cvwide{The interdisciplinary curriculum encompassed four major areas of
+computer engineering:} \\
+
+& \cvwide{\textbf{Computer Science \& Software Engineering:}
+Algorithms and data structures, compilers, object-oriented and distributed
+programming, software engineering, UML, design patterns, MVC, software testing,
+relational databases and SQL, linear optimization, and performance evaluation.} \\
+
+& \cvwide{\textbf{Computer Architecture:}
+Digital logic, microprocessors, pipelined RISC/CISC architectures, parallel
+computing, SIMD/MIMD systems, and shared- and distributed-memory organization.
+Hardware design included VHDL, Verilog, programmable logic, and ASIC synthesis
+and layout using LeonardoSpectrum and Mentor tools.} \\
+
+& \cvwide{\textbf{Physics \& Electronics:}
+Classical and quantum mechanics, electromagnetism, circuit analysis,
+semiconductor devices, analog and digital electronics, CMOS microelectronics,
+digital signal processing, Fourier and Z transforms, digital filters, and
+microprocessor-based control systems.} \\
+
+& \cvwide{\textbf{Communications \& Networks:}
+Communication theory, modulation, antennas, optical communications, TCP/IP,
+routing, TCP/UDP, wireless networks, and quality of service. Practical work
+included Java video streaming with RTSP/RTP, IEEE 802.11 analysis with Wireshark,
+and Android networking with Bluetooth and Wi-Fi.} \\
+
+& \cvwide{\cvblank} \\[-0.35em]
+\multirow{2}{\hsize}{Academic Positions}
+& \textbf{Research Collaborator}
+  \href{https://naavilam.github.io/reports/RCGI-Report.pdf}{[link]}
+  & 2023 -- 2025 \\*
+& \cvlocation{Department of Materials Physics and Mechanics (DFMT), Institute of Physics (IF), University of São Paulo (USP)} \\*
+& \cvwide{\textit{40 hours/week}} \\
+& \cvwide{\textit{Project: Quantum Computing Applied to Molecular Modeling}} \\
+
+& \cvwide{\textbf{Research Context:}
+Investigation of quantum computing methods for first-principles molecular
+modeling in materials and energy research. The work focused on computing
+ground-state energies of molecules relevant to the energy transition, including
+H$_2$ and CO$_2$, as a first step toward the use of quantum simulations in the
+discovery and development of new materials and sustainable energy technologies.} \\
+
+& \cvwide{\textbf{Quantum Simulation of Molecular Systems:}
+Developed first-principles quantum simulations for molecular ground-state
+energy estimation. Electronic-structure problems were formulated within the
+Born--Oppenheimer approximation and second quantization, with fermionic
+Hamiltonians mapped onto qubit operators using the Jordan--Wigner transformation.
+Ground-state energies were estimated with VQE using UCCSD ansätze and benchmarked
+against Hartree--Fock and Full Configuration Interaction (FCI) calculations.
+The study examined basis-set selection, active-space approximations, shot counts,
+and qubit-reduction strategies, and explored restricted Boltzmann machines (RBMs)
+as alternative variational representations of molecular quantum states.} \\
+
+& \cvwide{\textbf{Quantum Computing Methods \& Platforms:}
+Implemented and evaluated gate-based quantum algorithms across Amazon Braket,
+IBM Qiskit, Google Cirq, CERN Qibo, and PennyLane, considering superconducting,
+trapped-ion, photonic, and neutral-atom architectures. Hardware-oriented studies
+examined execution time, noise, and decoherence, together with NISQ error
+mitigation using zero-noise extrapolation (ZNE) and Clifford data regression
+(CDR).} \\
+
+
+
+& \cvwide{\cvblank} \\[-0.35em]
+
+ & \textbf{Teaching Assistant} \href{https://naavilam.github.io/agreements/SME0300-TA.pdf}{[link]} & Fall 2009 \\*
+ & \cvlocation{Institute of Mathematics and Computer Sciences (ICMC), University of São Paulo (USP)} \\*
+ & \cvwide{\textit{8 hours/week}} \\
+ & \cvwide{\textbullet{} SME0300 Numerical Methods I} \\
+ & \cvwide{\cvblank} \\[-0.35em]
+
+ & \textbf{Teaching Assistant} \href{https://naavilam.github.io/agreements/SME0601-TA.pdf}{[link]} & Spring 2009 \\*
+ & \cvlocation{Institute of Mathematics and Computer Sciences (ICMC), University of São Paulo (USP)} \\*
+ & \cvwide{\textit{8 hours/week}} \\
+ & \cvwide{\textbullet{} SME0601 Numerical Methods II} \\
+ & \cvwide{\cvblank} \\[-0.35em]
+ & \cvwide{\cvblank} \\[-0.35em]
+\multirow{2}{\hsize}{Academic Awards}
+& \textbullet{} 9th place -- ACM-ICPC / SBC Brazilian Programming Contest,
+First Phase
+\href{https://maratona.sbc.org.br/hist/2007/primeira-fase/}{[link]}
+& Sep 2007 \\*[0.25em]
+& \cvlocation{Campinas} \\*
+& \awardcomment{Competed as a member of team ``Greve de Acertos?'' in the
+first phase of the Brazilian Programming Contest
+(Maratona de Programação), the Brazilian regional competition of the
+ACM International Collegiate Programming Contest (ICPC).} \\
+\noalign{\vskip 0.65em}
+
+& \textbullet{} 6th place in the IPhO / SBF Brazilian Physics Olympiad
+\href{https://naavilam.github.io/certificates/obf-2003.pdf}{[link]}
+& Oct 2003 \\*[0.25em]
+& \awardcomment{National physics olympiad organized by the Brazilian Physical Society (SBF) and part of Brazil's selection process for the International Physics Olympiad (IPhO).} \\
+\noalign{\vskip 0.65em}
+
+& \textbullet{} 18th place in the OBM / XI OMEG
+\href{https://naavilam.github.io/certificates/omeg-2002.pdf}{[link]}
+& Sep 2002 \\*[0.25em]
+& \awardcomment{Mathematics olympiad competition associated with the Brazilian Mathematical Olympiad (OBM), Brazil's national mathematics olympiad and part of the country's selection pathway for the International Mathematical Olympiad (IMO).} \\
+\noalign{\vskip 0.65em}
+
+& \cvwide{\cvblank} \\[-0.35em]
+& \cvwide{\cvblank} \\[-0.35em]
+\pagebreak[2]
+
+Software
+& 1. MORAES, N. A.; LUZUM, M. W. \textit{hic-bayes}.
+\href{https://fma.if.usp.br/~avilamrs/index.html\#report-2026-06}{[Sec. 4.1]}
+& 2026 \\
+& \cvwide{Python software for Bayesian parameter estimation and Gaussian-process emulation in relativistic heavy-ioncollision studies. Implements PCA-based dimensionality reduction, Gaussian-process emulators, multivariate likelihoods, MCMC sampling, posterior analysis, and multi-fidelity workflows.} \\
+& \cvwide{\cvblank} \\[-0.4em]
+& 2. MORAES, N. A. \textit{Quantum Battleship}.
+\href{https://naavilam.github.io/_posts/2025-04-11-Quantum-Battleship.html}{[link]}
+& 2025 \\
+& \cvwide{Quantum computing game that allows users to play Battleship using real quantum computers.} \\
+& \cvwide{\cvblank} \\[-0.4em]
+& 3. MORAES, N. A. \textit{Molecular Symmetry}.
+\href{https://naavilam.github.io/_posts/2025-06-16-Molecular-Symmetry.html}{[link]}
+& 2025 \\
+& \cvwide{Web application for parsing molecular geometries from XYZ files and generating molecular symmetry reports.} \\
+
+
+& \cvwide{\cvblank} \\[-0.35em]
+& \cvwide{\cvblank} \\[-0.35em]
+\pagebreak[2]
+\multirow{2}{\hsize}{Leadership Experience} & Founder \& Team Lead \href{https://quantumera.ai/strategiq/index.html}{[link]} & Fall 2025 \\*
+ & \cvlocation{University of São Paulo (USP)} \\*
+ & \cvwide{DPG5011 -- Entrepreneurship} \\
+ & \cvwide{\textbullet{} Led a six-person team to develop a quantum computing startup concept.} \\
+ & \cvwide{\cvblank} \\[-0.35em]
+
+ & Founder \& Team Lead \href{https://quantumera.ai/strategiq/index.html}{[link]} & Spring 2025 \\*
+  & \cvlocation{University of São Paulo (USP)} \\*
+ & \cvwide{EAP5054 -- Entrepreneurship} \\
+ & \cvwide{\textbullet{} Founded and led a team of three to develop a quantum computing startup.} \\
+ & \cvwide{\cvblank} \\[-0.35em]
+
+ & Undergraduate Research Mentor & 2025 \\*
+ & \cvlocation{Institute of Physics, University of São Paulo (IFUSP)} \\*
+ & \cvwide{\textbullet{} Mentored five undergrads in quantum computing and supervised two symposium projects.} \\
+& \cvwide{\cvblank} \\[-0.35em]
+& \cvwide{\cvblank} \\[-0.35em]
+
+\multirow{2}{\hsize}{Professional Diplomas} & Postgraduate Specialization in Financial and Capital Markets \href{https://naavilam.github.io/diploma/Finance-and-Capital-Markets-Specialist.pdf}{[link]} & 2021 -- 2022 \\*
+ & \cvlocation{Mackenzie Presbyterian University} \\*
+ & \cvwide{\textbullet{} Quantitative methods, corporate finance, financing, and financial products and markets} \\
+ & \cvwide{\cvblank} \\[-0.35em]
+ & \cvwide{\cvblank} \\[-0.35em]
+
+\multirow{2}{\hsize}{Professional Experience} & Software Engineering Specialist & 2020 -- 2022 \\*
+ & \cvlocation{Open Co \href{https://open-co.com}{[link]}} \\*
+ & \cvwide{\textbullet{} Backend services for PIX installment payments and credit analysis in digital banking.} \\
+ & \cvwide{\cvblank} \\[-0.35em]
+
+ & Senior Software Engineer & 2019 -- 2021 \\*
+ & \cvlocation{TIDEXA \href{https://www.youtube.com/user/tidexa}{[link]}} \\*
+ & \cvwide{\textbullet{} Payroll system modernization from Oracle Forms and PL/SQL to Java.} \\
+ & \cvwide{\cvblank} \\[-0.35em]
+
+ & Competitive Public-Sector Examination Preparation & 2016 -- 2018 \\
+ & \cvwide{\textbullet{} Independent, full-time study for Brazilian public-sector examinations.} \\
+ & \cvwide{\cvblank} \\[-0.35em]
+
+ & Mid-Level Software Engineer & 2014 -- 2016 \\*
+ & \cvlocation{Itautec -- Grupo ITAUSA \href{https://pt.wikipedia.org/wiki/Itautec}{[link]}} \\*
+ & \cvwide{\textbullet{} Redesigned a banking application deployed across more than 5,000 branches.} \\
+ & \cvwide{\cvblank} \\[-0.35em]
+
+ & Junior Software Engineer & 2012 -- 2014 \\*
+ & \cvlocation{Itautec -- Grupo ITAUSA} \\*
+ & \cvwide{\textbullet{} Developed and maintained software for the retail industry.} \\
+ & \cvwide{\cvblank} \\[-0.35em]
+& \cvwide{\cvblank} \\[-0.35em]
+
+
+\multirow{2}{\hsize}{Talks \& Presentations}
+& \cvwide{\textbf{Conference Presentations}} \\[0.3em]
+
+& \cvwide{1. ``The Effect of Correlated Experimental Uncertainties on Bayesian Inference of Quark--Gluon Plasma Properties.'' \href{https://fma.if.usp.br/~avilamrs/index.html\#phenoexp}{[link]}} \\*
+& \cvlocation{PHENOEXP Workshop} \\*
+& \cvwide{Poster presentation, August 2026.} \\[0.4em]
+
+& \cvwide{2. ``Study of the Effect of Correlated Experimental Uncertainty on Bayesian Inference of Quark--Gluon Plasma Properties.'' \href{https://fma.if.usp.br/~avilamrs/index.html\#retinha-xxxiii}{[link]}} \\*
+& \cvlocation{XXXIII Reunião de Trabalho sobre Interações Hadrônicas (RETINHA XXXIII)} \\*
+& \cvwide{Oral presentation, June 2026.} \\[0.4em]
+
+& \cvwide{3. ``Risk Management and IT Governance in the Adoption of Quantum Computing: A COBIT 5-Based Conceptual Model.'' \href{https://naavilam.github.io/paper/quantum_it_governance_en.pdf}{[link]}} \\*
+& \cvlocation{5th Congress on Risk Management and ERM -- FEA--USP} \\*
+& \cvwide{Oral presentation, December 2025.} \\[0.4em]
+
+& \cvwide{4. ``Exploring the Potential of Quantum Computing in Materials Science.'' \href{https://naavilam.github.io/certificates/20250518_EOSBF.pdf}{[link]}} \\*
+& \cvlocation{Autumn Meeting of the Brazilian Physical Society} \\*
+& \cvwide{Oral presentation (co-author), May 2025.} \\[0.4em]
+& \cvwide{\cvblank} \\[-0.35em]
+& \cvwide{\textbf{Industry \& Professional Talks}} \\[0.3em]
+
+& \cvwide{1. ``Unveiling Quantum Computing: Practical Applications and Future Possibilities.'' \href{https://naavilam.github.io/assets/img/eventos/evento4.png}{[link]}} \\*
+& \cvlocation{Rio Innovation Week -- AI and Meta World} \\*
+& \cvwide{Talk, 2024.} \\[0.4em]
+
+& \cvwide{3. ``Shift Your Programming Paradigm to a Quantum Mindset.'' \href{https://naavilam.github.io/presentations/20220822_TDC_Business.pdf}{[link]}} \\*
+& \cvlocation{The Developer's Conference (TDC Business)} \\*
+& \cvwide{Talk, 2022.} \\[0.4em]
+\end{longtable}
+\end{document}

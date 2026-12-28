@@ -1,10 +1,10 @@
 # Fdb version 4
-["xdvipdfmx"] 1796093585.41254 "vitae.xdv" "vitae.pdf" "vitae" 1796093585.72598 0
-  "vitae.xdv" 1796093585.37878 171556 292f7fc0f1a6f26f18d7bd4574e7de7b "xelatex"
+["xdvipdfmx"] 1798479409.06817 "vitae.xdv" "vitae.pdf" "vitae" 1798479409.98638 0
+  "vitae.xdv" 1798479408.97603 174528 885743bf0c5d0ff3e9ab72a25fc0f86c "xelatex"
   (generated)
   "vitae.pdf"
   (rewritten before read)
-["xelatex"] 1796093584.60628 "vitae.tex" "vitae.xdv" "vitae" 1796093585.72537 0
+["xelatex"] 1798479407.11502 "vitae.tex" "vitae.xdv" "vitae" 1798479409.98473 0
   "/usr/local/texlive/2026/texmf-dist/fonts/map/fontname/texfonts.map" 1577235249 3524 cb3e574dea2d1052e39280babc910dc8 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/tfm/adobe/zapfding/pzdr.tfm" 1136768653 1528 f853c4d1b4e0550255e02831fdc8496f ""
   "/usr/local/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmmi6.tfm" 1136768653 1512 f21f83efb36853c0b70002322c1ab3ad ""
@@ -70,9 +70,9 @@
   "/usr/local/texlive/2026/texmf-dist/web2c/texmf.cnf" 1770478701 43630 e9fa012910491fe5ae08a72c3c2997a7 ""
   "/usr/local/texlive/2026/texmf-var/web2c/xetex/xelatex.fmt" 1794249547 5948569 4cbe76945ba39f373035e5f1b0e837dc ""
   "/usr/local/texlive/2026/texmf.cnf" 1774209515 577 648cd9f92f9c0eac486f4c71c85cfbbe ""
-  "vitae.aux" 1796093585.37822 234 353010dc7bb378d40008bd06bad136a4 "xelatex"
-  "vitae.out" 1796093585.2851 0 d41d8cd98f00b204e9800998ecf8427e "xelatex"
-  "vitae.tex" 1796093584.4994 25940 943a75a52339047011cb503e2fec349c ""
+  "vitae.aux" 1798479408.97446 234 353010dc7bb378d40008bd06bad136a4 "xelatex"
+  "vitae.out" 1798479408.71425 0 d41d8cd98f00b204e9800998ecf8427e "xelatex"
+  "vitae.tex" 1798479406.083 26422 989484b74d355e37b02c696676512d37 ""
   (generated)
   "vitae.aux"
   "vitae.log"

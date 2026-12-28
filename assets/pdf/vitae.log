@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999998 (TeX Live 2026) (preloaded format=xelatex 2026.11.9)  30 NOV 2026 23:53
+This is XeTeX, Version 3.141592653-2.6-0.999998 (TeX Live 2026) (preloaded format=xelatex 2026.11.9)  28 DEC 2026 14:36
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -526,21 +526,16 @@ LaTeX Font Info:    External font `cmex10' loaded for size
 LaTeX Font Info:    External font `cmex10' loaded for size
 (Font)              <6> on input line 123.
 
-Underfull \hbox (badness 1609) in paragraph at lines 287--287
-[][]\TU/texgyreschola(0)/m/n/9 Application accepted; participation in the Quant
-um Computing and Sustainability
- []
-
-
 ignored: Infinite glue shrinkage found in box being split [1
 
 ]
-ignored: Infinite glue shrinkage found in box being split [2]
-ignored: Infinite glue shrinkage fo
-und in box being split [3]
-ignored: Infinite glue shrinkage found in box being split [4]
-ignored: I
-nfinite glue shrinkage found in box being split [5]
+ignored: Infinite glue shrinkage found in box being split
+[2]
+ignored: Infinite glue shrinkage found in box being split [3]
+ignored: Infinite glue shrinkage 
+found in box being split [4]
+ignored: Infinite glue shrinkage found in box being split [5
+]
 LaTeX Font Info:    External font `cmex10' loaded for size
 (Font)              <8> on input line 452.
  [6] (./vitae.aux)
@@ -560,4 +555,4 @@ Here is how much of TeX's memory you used:
  1348 hyphenation exceptions out of 8191
  73i,8n,93p,1002b,468s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
-Output written on vitae.xdv (6 pages, 171556 bytes).
+Output written on vitae.xdv (6 pages, 174528 bytes).
